@@ -24,9 +24,7 @@ This is a guide to direct dependencies, not a replacement for their full license
 The following images were supplied with the original coursework. No separate creator or reuse license was recorded in the source repository:
 
 - `frontend/Logo.png` and `frontend/Portal_login/Logo.png`
-- `frontend/Food.gif` and `frontend/Canvas/Food.gif`
-- `frontend/Portal_login/Background.png`
-- `frontend/Capture.PNG`
+- `frontend/Portal_login/Background.jpg` (resized from the original PNG)
 
 They are retained as project history and are excluded from the MIT grant unless their original rights holder has authorized that license. Before reusing these assets separately, establish their provenance or replace them with assets you own. The MIT grant for the application source does not claim ownership of third-party brands, fonts, emoji, or imagery.
 
